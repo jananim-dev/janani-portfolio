@@ -313,13 +313,25 @@
   .reveal{ opacity:0; transform:translateY(26px); transition:opacity .7s ease, transform .7s cubic-bezier(0.22,1,0.36,1); }
   .reveal.in-view{ opacity:1; transform:translateY(0); }
 
+  #experience{ scroll-margin-top:80px; }
+  .exp-top{ display:flex; justify-content:space-between; align-items:flex-start; gap:14px; flex-wrap:wrap; margin-bottom:14px; }
+  .exp-top .project-title{ margin-bottom:4px; }
+  .exp-company{ color:var(--blue); font-weight:700; font-size:0.92rem; }
+  .exp-date{ font-size:0.8rem; font-weight:700; color:#7fd99a; background:rgba(127,217,154,0.1); border:1px solid rgba(127,217,154,0.3); padding:5px 12px; border-radius:100px; white-space:nowrap; }
+  .exp-list{ list-style:none; margin:0 0 18px; padding:0; }
+  .exp-list li{ position:relative; padding-left:20px; margin-bottom:8px; color:var(--ink-soft); font-size:0.98rem; max-width:70ch; }
+  .exp-list li::before{ content:"▹"; position:absolute; left:0; color:var(--purple); font-weight:800; }
+  #experience .project-stack{ margin-bottom:0; }
+
   @media (max-width:700px){
     .about-grid{ grid-template-columns:1fr; }
     .register-row{ grid-template-columns:60px 1fr; }
     .register-row .score{ grid-column:2; text-align:left; margin-top:2px; }
     .register-row.head .score{ display:none; }
-    .nav-links{ gap:14px; font-size:0.8rem; }
+    .nav-inner{ flex-wrap:wrap; row-gap:6px; }
+    .nav-links{ gap:6px 12px; font-size:0.76rem; flex-wrap:wrap; }
     section{ padding:44px 0; }
+    #experience{ scroll-margin-top:130px; }
   }
 </style>
 </head>
@@ -335,6 +347,7 @@
     <nav class="nav-links">
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
       <a href="#work">Work</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
@@ -433,6 +446,31 @@
     <div class="learning-badge">
       <span class="learning-dot"></span>
       <span><strong>Currently learning:</strong> Software Testing — Postman → Manual Testing → JIRA → Selenium</span>
+    </div>
+  </section>
+
+  <section id="experience" class="reveal">
+    <div class="eyebrow">Experience</div>
+    <h2 class="sec-title">Internship</h2>
+    <div class="project">
+      <div class="exp-top">
+        <div>
+          <h3 class="project-title">Intern — Software Engineer</h3>
+          <div class="exp-company">Aazhi Technology · Cuddalore</div>
+        </div>
+        <span class="exp-date"><time datetime="2026-08">Aug 2026</time> – <time datetime="2026-12">Dec 2026</time></span>
+      </div>
+      <ul class="exp-list" role="list">
+        <li>Tested web application forms, validation, and print and PDF output, then retested fixes.</li>
+        <li>Documented bug severity, status, and steps to reproduce, and tracked issues in Excel through closure.</li>
+        <li>Maintained test checklists for each module and shared regular progress updates with the team.</li>
+      </ul>
+      <div class="project-stack">
+        <span class="stack-chip">Manual Testing</span>
+        <span class="stack-chip">Bug Reporting</span>
+        <span class="stack-chip">Test Checklists</span>
+        <span class="stack-chip">Excel</span>
+      </div>
     </div>
   </section>
 
@@ -535,6 +573,8 @@
         <a class="btn btn-primary" href="mailto:jananimdevi@gmail.com">jananimdevi@gmail.com</a>
         <a class="btn btn-ghost" href="https://github.com/jananim-dev" target="_blank" rel="noopener">GitHub</a>
         <a class="btn btn-ghost" href="https://linkedin.com/in/janani-m-358161273" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="resume.pdf" target="_blank" rel="noopener">Resume (Full Stack)</a>
+        <a class="btn btn-ghost" href="resume-qa.pdf" target="_blank" rel="noopener">Resume (QA)</a>
       </div>
     </div>
   </section>
