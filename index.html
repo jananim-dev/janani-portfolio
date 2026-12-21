@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Janani M — Full Stack Web Developer</title>
+<title>Janani M — Full Stack Developer &amp; QA Tester</title>
+<meta name="description" content="Janani M — MCA graduate from Cuddalore, Tamil Nadu. Full Stack Developer (Node.js, Express, MySQL) and QA Tester with a 3-month software engineering internship. Open to work.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -308,14 +309,6 @@
   .contact-links a{ font-weight:800; transition:transform .2s ease, box-shadow .2s ease; }
   .contact-links a:hover{ transform:translateY(-3px) scale(1.04); }
 
-  /* EXPERIENCE */
-  .exp-top{ display:flex; justify-content:space-between; align-items:flex-start; gap:14px; flex-wrap:wrap; margin-bottom:14px; }
-  .exp-company{ color:var(--blue); font-weight:700; font-size:0.92rem; }
-  .exp-date{ font-size:0.8rem; font-weight:700; color:#7fd99a; background:rgba(127,217,154,0.1); border:1px solid rgba(127,217,154,0.3); padding:5px 12px; border-radius:100px; white-space:nowrap; }
-  .exp-list{ list-style:none; margin:0 0 18px; padding:0; }
-  .exp-list li{ position:relative; padding-left:20px; margin-bottom:8px; color:var(--ink-soft); font-size:0.98rem; max-width:70ch; }
-  .exp-list li::before{ content:"▹"; position:absolute; left:0; color:var(--purple); font-weight:800; }
-
   footer{ padding:32px 0 60px; text-align:center; font-size:0.82rem; color:var(--ink-soft); }
 
   .reveal{ opacity:0; transform:translateY(26px); transition:opacity .7s ease, transform .7s cubic-bezier(0.22,1,0.36,1); }
@@ -330,6 +323,21 @@
     .nav-links{ gap:12px; font-size:0.76rem; flex-wrap:wrap; }
     section{ padding:44px 0; }
   }
+  /* EXPERIENCE */
+  .exp-top{ display:flex; justify-content:space-between; align-items:flex-start; gap:14px; flex-wrap:wrap; margin-bottom:14px; }
+  .exp-company{ color:var(--blue); font-weight:700; font-size:0.92rem; }
+  .exp-date{ font-size:0.8rem; font-weight:700; color:#7fd99a; background:rgba(127,217,154,0.1); border:1px solid rgba(127,217,154,0.3); padding:5px 12px; border-radius:100px; white-space:nowrap; }
+  .exp-list{ list-style:none; margin:0 0 18px; padding:0; }
+  .exp-list li{ position:relative; padding-left:20px; margin-bottom:8px; color:var(--ink-soft); font-size:0.98rem; max-width:70ch; }
+  .exp-list li::before{ content:"▹"; position:absolute; left:0; color:var(--purple); font-weight:800; }
+
+  /* PROJECT CARD (HireConnect + client project) */
+  .project h3{ font-family:'Sora', sans-serif; font-size:1.25rem; font-weight:800; margin-bottom:10px; }
+  .project > p{ color:var(--ink-soft); font-size:0.98rem; margin-bottom:18px; max-width:64ch; }
+  .project .stack{ display:flex; flex-wrap:wrap; gap:8px; margin-bottom:20px; }
+  .btn-group{ display:flex; gap:12px; flex-wrap:wrap; margin-bottom:20px; }
+  .btn-secondary{ border:1.5px solid var(--line); color:var(--ink); background:rgba(255,255,255,0.03); }
+  .btn-secondary:hover{ border-color:var(--purple); color:#fff; }
 </style>
 </head>
 <body>
@@ -357,13 +365,14 @@
   <section class="hero" style="border-top:none;">
     <div class="hero-inner">
       <div class="hero-text">
-        <span class="hero-tag"><span class="dot"></span> Open to work — Full Stack Developer</span>
+        <span class="hero-tag"><span class="dot"></span> Open to work — Full Stack Developer / QA Tester</span>
         <h1>I build clean, working web apps — <span class="grad">front to back.</span></h1>
-        <p class="sub">I'm <strong>Janani M</strong>, an MCA graduate (CGPA 9.1) from Cuddalore, Tamil Nadu, working across <strong>Node.js, Express, MySQL, and React</strong>.</p>
+        <p class="sub">I'm <strong>Janani M</strong>, an MCA graduate (CGPA 9.1) from Cuddalore, Tamil Nadu, working across <strong>Node.js, Express, MySQL, and Flask</strong>.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#work">See my work</a>
           <a class="btn btn-ghost" href="#contact">Get in touch</a>
-          <a class="btn btn-ghost" href="resume.pdf" target="_blank" rel="noopener">📄 Download Resume</a>
+          <a class="btn btn-ghost" href="resume.pdf" target="_blank" rel="noopener">📄 Resume (Full Stack)</a>
+          <a class="btn btn-ghost" href="resume-qa.pdf" target="_blank" rel="noopener">📄 Resume (QA)</a>
         </div>
       </div>
       <div class="photo-ring">
@@ -378,14 +387,16 @@
     <div class="about-grid">
       <div class="about-body">
         <p>I graduated with an <strong>MCA from Krishnasamy College of Engineering & Technology</strong> in 2026, after a BCA from Immaculate College for Women — both finished with a CGPA above 9.</p>
-        <p>I work mainly in the <strong>Node.js / Express / MySQL</strong> stack, with React on the front end when a project needs it, and Python/Flask when it doesn't.</p>
-        <p>Currently taking on freelance and full-time web development work, based in Cuddalore District and open to remote roles.</p>
+        <p>I work mainly in the <strong>Node.js / Express / MySQL</strong> stack, with Python/Flask for lighter apps, and basic React on the front end.</p>
+        <p>I also completed a <strong>three-month software engineering internship at Aazhi Technology</strong>, where I tested web modules manually, reported bugs and retested fixes, and I've built and launched a live website for a real client.</p>
+        <p>Currently taking on freelance and full-time web development and QA work, based in Cuddalore District and open to remote roles.</p>
       </div>
       <div class="stat-block">
-        <div class="stat-row"><span class="k">Role</span><span class="v">Full Stack Developer</span></div>
+        <div class="stat-row"><span class="k">Role</span><span class="v">Full Stack Developer / QA Tester</span></div>
         <div class="stat-row"><span class="k">Based in</span><span class="v">Cuddalore, TN</span></div>
-        <div class="stat-row"><span class="k">Open to</span><span class="v">Remote / Pondicherry</span></div>
+        <div class="stat-row"><span class="k">Open to</span><span class="v">Cuddalore / Pondicherry / Remote</span></div>
         <div class="stat-row"><span class="k">Degree</span><span class="v">MCA, 2026</span></div>
+        <div class="stat-row"><span class="k">Experience</span><span class="v">3-month internship + client project</span></div>
         <div class="stat-row"><span class="k">Status</span><span class="v">Available now</span></div>
       </div>
     </div>
@@ -412,7 +423,7 @@
       <div class="skill-num-card">
         <span class="skill-num">03</span>
         <div>
-          <div class="skill-num-title">JavaScript & React</div>
+          <div class="skill-num-title">JavaScript & React (basic)</div>
           <div class="skill-num-desc">Interactive UIs, component structure</div>
         </div>
       </div>
@@ -435,8 +446,8 @@
       <div class="cert-chip">
         <span class="cert-icon">🎤</span>
         <div>
-          <div class="cert-title">Paper Presented — NCETEST '26</div>
-          <div class="cert-sub">Participation certificate · St. Anne's College of Engineering & Technology</div>
+          <div class="cert-title">Presented at NCETEST '26 — 9th National Conference</div>
+          <div class="cert-sub">Published in IRJMETS · Vol. 8, Issue 6, June 2026</div>
         </div>
       </div>
     </div>
@@ -455,13 +466,12 @@
           <div class="project-title" style="margin-bottom:4px;">Intern — Software Engineer</div>
           <div class="exp-company">Aazhi Technology · Cuddalore</div>
         </div>
-        <span class="exp-date">Aug 2026 – Dec 2026</span>
+        <span class="exp-date">24 Aug 2026 – 7 Dec 2026</span>
       </div>
       <ul class="exp-list">
         <li>Tested web application modules (forms, validations, print / PDF output) and verified bug fixes by retesting.</li>
         <li>Reported bugs with severity, status and steps to reproduce, and tracked them in Excel until closed.</li>
         <li>Maintained module-wise test checklists and shared regular status updates with the team.</li>
-        <li>Completed the three-month internship with commitment, teamwork and a positive attitude.</li>
       </ul>
       <div class="project-stack" style="margin-bottom:0;">
         <span class="stack-chip">Manual Testing</span>
@@ -470,6 +480,7 @@
         <span class="stack-chip">Excel</span>
       </div>
     </div>
+  
   </section>
 
   <section id="work" class="reveal">
@@ -478,7 +489,7 @@
 
     <div class="project">
       <span class="project-tab">📁 academic-event-registration</span>
-      <span class="project-badge">📄 Published — IRJMETS</span>
+      <span class="project-badge">★ Presented at NCETEST '26</span>
       <div class="project-title">Cloud-Based Academic Event Registration & Digital Invitation System</div>
       <p class="project-desc">MCA final year project — a full-stack platform supporting Convocation, Sports Day, and Annual Day registrations with student verification, automated PDF invitation generation, and an admin dashboard. Published in IRJMETS.</p>
       <div class="project-stack">
@@ -500,38 +511,61 @@
     </div>
 
 
-    <div class="project">
-      <span class="project-tab">📁 hireconnect</span>
-      <div class="project-title">HireConnect - Job Portal</div>
-      <p class="project-desc">A full-stack job portal where Job Seekers can apply for jobs and Employers can post jobs. Built with Flask and deployed on Railway.</p>
+   <div class="project">
+      <span class="project-tab">📁 ns-traders-website</span>
+      <span class="project-badge">Client Project</span>
+      <div class="project-title">NS Traders — Construction Materials &amp; Transport Website</div>
+      <p class="project-desc">A live business website for a construction materials supplier in Puducherry: product and service pages, background videos, gallery, WhatsApp enquiry form and a poster-upload admin page for the staff, deployed with a custom domain.</p>
       <div class="project-stack">
-        <span class="stack-chip">Flask</span>
-        <span class="stack-chip">Python</span>
-        <span class="stack-chip">MySQL</span>
-        <span class="stack-chip">HTML/CSS</span>
-        <span class="stack-chip">Railway</span>
+        <span class="stack-chip">HTML / CSS / JavaScript</span>
+        <span class="stack-chip">Cloudinary</span>
+        <span class="stack-chip">Google Sheets</span>
+        <span class="stack-chip">Vercel</span>
       </div>
-      <div style="display:flex; gap:12px; flex-wrap:wrap; margin-bottom:20px;">
-        <a class="btn btn-primary" href="https://hireconnect-production.up.railway.app" target="_blank" rel="noopener">▶ View Live Demo</a>
-        <a class="btn btn-ghost" href="https://github.com/jananim-dev/hireconnect" target="_blank" rel="noopener">GitHub</a>
-      </div>
+      <a class="btn btn-primary live-demo-btn" style="margin-bottom:0;" href="https://nsbluemetaltransports.in" target="_blank" rel="noopener">▶ View Live Site</a>
+    </div>
+
+   <div class="project">
+  <h3>HireConnect - Job Portal</h3>
+  <p>A full-stack job portal where Job Seekers can apply for jobs and Employers can post jobs. Built with Flask and deployed on Railway.</p>
+  
+  <div class="stack">
+    <span class="stack-chip">Flask</span>
+    <span class="stack-chip">Python</span>
+    <span class="stack-chip">MySQL</span>
+    <span class="stack-chip">HTML/CSS</span>
+    <span class="stack-chip">Railway</span>
+  </div>
+
+  <div class="btn-group">
+    <a class="btn btn-primary" href="https://hireconnect-production.up.railway.app" target="_blank">Live Demo</a>
+    <a class="btn btn-secondary" href="https://github.com/jananim-dev/hireconnect" target="_blank">GitHub</a>
+  </div>
+
   <div class="shot-grid">
-    <img src="project-shots2/hire-01-home.png" alt="HireConnect homepage with available jobs" loading="lazy">
-    <img src="project-shots2/hire-02-login.png" alt="Create account form" loading="lazy">
-    <img src="project-shots2/hire-03-jobs.png" alt="Post a job form" loading="lazy">
-    <img src="project-shots2/hire-04-job-posts.png" alt="Applicants list for a job" loading="lazy">
-    <img src="project-shots2/hire-05-student.png" alt="My applications page" loading="lazy">
-    <img src="project-shots2/hire-07admin.png" alt="Applicants with status update" loading="lazy">
-    <img src="project-shots2/hire-08-company.png" alt="Job search page" loading="lazy">
+    <img src="project-shots2/hire-01-home.png" alt="Homepage" loading="lazy">
+    <img src="project-shots2/hire-02-login.png" alt="Login and register" loading="lazy">
+    <img src="project-shots2/hire-03-jobs.png" alt="Job listings" loading="lazy">
+    <img src="project-shots2/hire-04-job-posts.png" alt="Job applications" loading="lazy">
+    <img src="project-shots2/hire-05-student.png" alt="Job seeker dashboard" loading="lazy">
+    <img src="project-shots2/hire-07admin.png" alt="Admin dashboard" loading="lazy">
+    <img src="project-shots2/hire-08-company.png" alt="Employer dashboard" loading="lazy">
   </div>
 </div>
 
-    <div class="soon-grid">
-      <div class="soon-card">
-        <span class="soon-folder">⬆️</span>
-        <div class="soon-title">Upload project</div>
-        <div class="soon-tag">Space reserved — new work coming soon</div>
+    <div class="project">
+      <span class="project-tab">📁 qa-sample-test-cases</span>
+      <div class="project-title">QA Sample — Test Cases for the Event Registration App</div>
+      <p class="project-desc">32 manual test cases across student verification, registration, admin approval, analytics and PDF invitations, written in Excel. First run on the live app: 3 passed and 9 were blocked because the demo events had passed their registration deadline. The rest will run after the demo data is refreshed.</p>
+      <div class="project-stack" style="margin-bottom:0;">
+        <span class="stack-chip">Manual Testing</span>
+        <span class="stack-chip">Test Cases</span>
+        <span class="stack-chip">Excel</span>
       </div>
+      <a class="btn btn-primary live-demo-btn" href="Event_Registration_Test_Cases_and_Bug_Report.xlsx" download>⬇ Download Excel</a>
+    </div>
+
+    <div class="soon-grid">
       <div class="soon-card">
         <span class="soon-folder">⬆️</span>
         <div class="soon-title">Upload project</div>
@@ -553,7 +587,7 @@
         <span class="score">9.1 CGPA</span>
       </div>
       <div class="register-row">
-        <span class="yr">2024</span>
+        <span class="yr">2023</span>
         <span class="institute">Immaculate College for Women<small>Bachelor of Computer Applications (BCA)</small></span>
         <span class="score">9.16 CGPA</span>
       </div>
@@ -569,7 +603,6 @@
         <a class="btn btn-primary" href="mailto:jananimdevi@gmail.com">jananimdevi@gmail.com</a>
         <a class="btn btn-ghost" href="https://github.com/jananim-dev" target="_blank" rel="noopener">GitHub</a>
         <a class="btn btn-ghost" href="https://linkedin.com/in/janani-m-358161273" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn btn-ghost" href="resume-qa.pdf" target="_blank" rel="noopener">📄 Resume (QA)</a>
       </div>
     </div>
   </section>
