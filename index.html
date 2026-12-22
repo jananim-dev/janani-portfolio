@@ -338,6 +338,27 @@
   .btn-group{ display:flex; gap:12px; flex-wrap:wrap; margin-bottom:20px; }
   .btn-secondary{ border:1.5px solid var(--line); color:var(--ink); background:rgba(255,255,255,0.03); }
   .btn-secondary:hover{ border-color:var(--purple); color:#fff; }
+
+  /* NAV PILLS + EVEN MOBILE HEADER */
+  .nav-links{ gap:10px; }
+  .nav-links a{ padding:8px 16px; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,0.04); line-height:1.2; }
+  .nav-links a:hover{ transform:none; color:#fff; border-color:var(--purple); background:rgba(139,92,246,0.18); }
+  @media (max-width:700px){
+    .nav-inner{ flex-direction:column; align-items:stretch; gap:12px; padding:14px 18px; }
+    .nav-mark{ text-align:center; font-size:1.5rem; }
+    .nav-links{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; font-size:0.8rem; }
+    .nav-links a{ text-align:center; padding:9px 6px; }
+  }
+  /* EVEN PROJECT SPACING */
+  .project{ margin-bottom:24px; }
+  .project-row{ display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-bottom:24px; align-items:stretch; }
+  .project-row .project{ margin-bottom:0; display:flex; flex-direction:column; }
+  .project-row .project-desc{ max-width:none; }
+  .project-row .live-demo-btn{ margin-top:auto; margin-bottom:0; align-self:flex-start; }
+  .soon-grid{ margin-top:0; grid-template-columns:1fr; }
+  @media (max-width:760px){ .project-row{ grid-template-columns:1fr; } }
+  .project-head{ display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+  .project-head .project-tab, .project-head .project-badge{ margin:0; }
 </style>
 </head>
 <body>
@@ -512,20 +533,6 @@
 
 
    <div class="project">
-      <span class="project-tab">📁 ns-traders-website</span>
-      <span class="project-badge">Client Project</span>
-      <div class="project-title">NS Traders — Construction Materials &amp; Transport Website</div>
-      <p class="project-desc">A live business website for a construction materials supplier in Puducherry: product and service pages, background videos, gallery, WhatsApp enquiry form and a poster-upload admin page for the staff, deployed with a custom domain.</p>
-      <div class="project-stack">
-        <span class="stack-chip">HTML / CSS / JavaScript</span>
-        <span class="stack-chip">Cloudinary</span>
-        <span class="stack-chip">Google Sheets</span>
-        <span class="stack-chip">Vercel</span>
-      </div>
-      <a class="btn btn-primary live-demo-btn" style="margin-bottom:0;" href="https://nsbluemetaltransports.in" target="_blank" rel="noopener">▶ View Live Site</a>
-    </div>
-
-   <div class="project">
   <h3>HireConnect - Job Portal</h3>
   <p>A full-stack job portal where Job Seekers can apply for jobs and Employers can post jobs. Built with Flask and deployed on Railway.</p>
   
@@ -553,16 +560,31 @@
   </div>
 </div>
 
+    <div class="project-row">
+   <div class="project">
+      <div class="project-head"><span class="project-tab">📁 ns-traders-website</span><span class="project-badge">Client Project</span></div>
+      <div class="project-title">NS Traders — Construction Materials &amp; Transport Website</div>
+      <p class="project-desc">A live business website for a construction materials supplier in Puducherry: product and service pages, background videos, gallery, WhatsApp enquiry form and a poster-upload admin page for the staff, deployed with a custom domain.</p>
+      <div class="project-stack">
+        <span class="stack-chip">HTML / CSS / JavaScript</span>
+        <span class="stack-chip">Cloudinary</span>
+        <span class="stack-chip">Google Sheets</span>
+        <span class="stack-chip">Vercel</span>
+      </div>
+      <a class="btn btn-primary live-demo-btn" style="margin-bottom:0;" href="https://nsbluemetaltransports.in" target="_blank" rel="noopener">▶ View Live Site</a>
+    </div>
+
     <div class="project">
-      <span class="project-tab">📁 qa-sample-test-cases</span>
+      <div class="project-head"><span class="project-tab">📁 qa-sample-test-cases</span><span class="project-badge">QA Sample</span></div>
       <div class="project-title">QA Sample — Test Cases for the Event Registration App</div>
       <p class="project-desc">32 manual test cases across student verification, registration, admin approval, analytics and PDF invitations, written in Excel. First run on the live app: 3 passed and 9 were blocked because the demo events had passed their registration deadline. The rest will run after the demo data is refreshed.</p>
-      <div class="project-stack" style="margin-bottom:0;">
+      <div class="project-stack">
         <span class="stack-chip">Manual Testing</span>
         <span class="stack-chip">Test Cases</span>
         <span class="stack-chip">Excel</span>
       </div>
       <a class="btn btn-primary live-demo-btn" href="Event_Registration_Test_Cases_and_Bug_Report.xlsx" download>⬇ Download Excel</a>
+    </div>
     </div>
 
     <div class="soon-grid">
@@ -587,7 +609,7 @@
         <span class="score">9.1 CGPA</span>
       </div>
       <div class="register-row">
-        <span class="yr">2024</span>
+        <span class="yr">2023</span>
         <span class="institute">Immaculate College for Women<small>Bachelor of Computer Applications (BCA)</small></span>
         <span class="score">9.16 CGPA</span>
       </div>
